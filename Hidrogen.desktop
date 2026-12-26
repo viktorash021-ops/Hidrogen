@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Hidrogen
+GenericName=Web Browser
+Comment=Private, focused browser for Linux
+Exec=/home/victor/.local/bin/hidrogen
+Icon=hidrogen
+Terminal=false
+Categories=Network;WebBrowser;
+Keywords=browser;web;private;
+StartupNotify=true
+StartupWMClass=app.hidrogen.Browser
